@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-69%25-green)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 现代人力资源管理系统（HRMS）考勤看板：仪表盘、每日/月度考勤、考勤修正、请假管理、员工档案、项目、开票、报表与薪资单。14 个功能模块，基于 React 18 + motion + Vite 8 + Tailwind CSS 4，演示数据纯本地。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
