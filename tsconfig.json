@@ -690,5 +690,8 @@
   "include": [
     "src",
     "vite.config.ts"
+  ],
+  "exclude": [
+    "src/app/components/ui/chart.tsx"
   ]
 }
