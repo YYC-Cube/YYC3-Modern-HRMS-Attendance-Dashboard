@@ -385,7 +385,7 @@ export function Projects() {
 
       {/* Status Summary */}
       <div className="grid grid-cols-4 gap-4">
-        {(['all', 'Active', 'Completed', 'On Hold', 'Delayed'] as const).slice(1).map(s => {
+        {((['Active', 'Completed', 'On Hold', 'Delayed'] as const).slice(0).map(s => s as ProjectStatus)).map(s => {
           const count = projects.filter(p => p.status === s).length;
           const cfg = statusConfig[s];
           return (
