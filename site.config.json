@@ -1,10 +1,15 @@
 {
-  "description": "Manage monthly attendance with interactive calendar views, track project timelines, invoicing, and notes, all enhanced with smooth UI transitions for seamless user experience.",
+  "description": "管理月度考勤与排班的交互式看板，支持日历视图、项目时间线与发票管理。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ 现代 HRMS 考勤看板",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
