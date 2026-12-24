@@ -106,6 +106,9 @@ importers:
       '@radix-ui/react-tooltip':
         specifier: 1.1.8
         version: 1.1.8(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@yyc3/i18n-core':
+        specifier: 3.6.1
+        version: 3.6.1
       canvas-confetti:
         specifier: 1.9.4
         version: 1.9.4
@@ -1708,6 +1711,15 @@ packages:
 
   '@vitest/spy@5.0.3':
     resolution: {integrity: sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg==}
+
+  '@yyc3/i18n-core@3.6.1':
+    resolution: {integrity: sha512-rywlXBlqmzrmNO7uVe8YFEIRIxjeFLi+wuvgI3RfbO/yqhYZ129VfSDo+Hchz5F5AZAY7qIMDJnKEwaZz6xvrw==}
+    engines: {node: '>=20.19.0'}
+    peerDependencies:
+      lit: ^3.0.0
+    peerDependenciesMeta:
+      lit:
+        optional: true
 
   aria-hidden@1.2.6:
     resolution: {integrity: sha512-ik3ZgC9dY/lYVVM++OISsaYDeg1tb0VtP5uL3ouh1koGOaUMDPpbFIei4JkFimWUFPn90sbMNMXQAIVOlnYKJA==}
@@ -4066,6 +4078,8 @@ snapshots:
       vite: 8.4.4(@types/node@22.20.8)(jiti@2.7.0)
 
   '@vitest/spy@5.0.3': {}
+
+  '@yyc3/i18n-core@3.6.1': {}
 
   aria-hidden@1.2.6:
     dependencies:
