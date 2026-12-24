@@ -22,3 +22,6 @@ __figma__entrypoint__.ts
 /.plugins/
 /.opencode-skills/
 coverage/
+
+# 本地工具状态（Mimosa 扫描器等）
+.mimosa/
