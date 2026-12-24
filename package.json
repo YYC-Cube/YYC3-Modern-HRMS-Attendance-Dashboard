@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
+  "keywords": ["yyc3-modern-hrms-attendance-dashboard", "admin", "ai-family", "attendance", "coverage-gated", "dashboard", "hr", "hrms", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "build": "vite build --config vite.figma.config.ts",
     "dev": "vite --config vite.figma.config.ts",
